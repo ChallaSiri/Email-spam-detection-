@@ -1,67 +1,89 @@
-<!-- PROJECT TITLE -->
-<h1 align="center">Email Spam Detection</h1>
+# 📧 Email Spam Detection using Machine Learning (NLP + TF-IDF)
 
-<!-- HEADER -->
-<p align="center">
-  <img src="Images/Email_Spam_Detection_Cover.png"/>
-</p>
+This project focuses on identifying whether an email message is **spam** or **not spam** using Machine Learning and Natural Language Processing (NLP).  
+The model reads raw email text, extracts important words, converts text into numerical features using **TF-IDF**, and then classifies the message using a machine-learning algorithm.
 
-<!-- PROJECT DESCRIPTION -->
-## <br>**➲ Project description**
-Email spam detection system is used to detect email spam using Machine Learning technique called Natural Language Processing and Python, where we have a dataset contain a lot of emails by extract important words and then use naive classifier we can detect if this email is spam or not.
+Spam detection is one of the most common NLP applications used in real-world email systems.
 
-<!-- PREREQUISTIES -->
-## <br>**➲ Prerequisites**
-This is list of required packages and modules for the project to be installed :
-* <a href="https://www.python.org/downloads/" target="_blank">Python 3.x</a>
-* Pandas 
-* Numpy
-* Scikit-learn
-* NLTK
+---
 
-Install all required packages :
- ```sh
-  pip install -r requirements.txt
-  ```
+## 🚀 Project Overview
 
-<!-- THE DATASET -->
-## <br>**➲ The Dataset**
-Human activites dataset contain about 5728 record which is a sample of an email
-and a target column "spam" which describe the state of an email spam or not.<br>
+This project includes:
 
-<!-- CODING SECTIONS -->
-## <br>**➲ Coding Sections**
-In this part we will see the project code divided to sections as follows:
-<br>
+- Cleaning and preprocessing email text  
+- Removing punctuation, stopwords, and noise  
+- Converting text to vectors using **TF-IDF**  
+- Training ML models (Naïve Bayes / Logistic Regression)  
+- Evaluating model performance  
+- Making predictions on new unseen email text  
 
-- Section 1 | The Data :<br>
-In this section we aim to do some operations on the dataset before training the model on it,
-processes like :
-  1. Data Loading : Load the dataset
-  2. Data Visualization : Visualize dataset features
-  3. Data Cleaning : Remove stopwords and duplicates values
-  4. Data Splitting : Split the dataset into training and testing sets<br><br>
+The goal is to understand how NLP techniques work for text classification and how classical ML models detect spam patterns.
 
-- Section 2 | The Model :<br>
-The dataset is ready for training, so we create a naive classifier using scikit-learn and thin fit it to the data, and finally we evaluate the model by getting accuracy, classification report and confusion matrix<br>
+---
 
-<!-- INSTALLATION -->
-## ➲ Installation
-1. Clone the repo
-   ```sh
-   git clone https://github.com/omaarelsherif/Email-Spam-Detection-Using-Machine-Learning.git
-   ```
-2. Open 'main.ipynb' in Google Colab or VScode and enjoy
+## 📦 Prerequisites
 
-<!-- REFERENCES -->
-## <br>**➲ References**
-These links may help you to better understanding of the project idea and techniques used :
-1. Spam detection in machine learning : https://bit.ly/3nwiKtA
-2. Naive-bayes algorithm : https://bit.ly/3zc9SLH
-3. Model evaluation : https://bit.ly/3B12VOO
+You need the following libraries (all included in `requirements.txt`):
 
-<!-- CONTACT -->
-## <br>**➲ Contact**
-- E-mail   : [omaarelsherif@gmail.com](mailto:omaarelsherif@gmail.com)
-- LinkedIn : https://www.linkedin.com/in/omaarelsherif/
-- Facebook : https://www.facebook.com/omaarelshereif
+- Python 3.x  
+- Pandas  
+- NumPy  
+- Scikit-learn  
+- NLTK  
+
+Install all dependencies:
+Dataset
+
+The dataset contains 5,728 email records, each labeled as:
+
+spam — unwanted / promotional / fraudulent email
+
+ham — legitimate email
+
+Each row contains:
+
+message → email text
+
+spam → classification label (1 = spam, 0 = ham)
+Section 1 — Data Preparation
+
+Load dataset
+
+Explore and visualize distributions
+
+Clean text (remove stopwords, lowercase, remove punctuation)
+
+Split into training & testing sets
+
+🔹 Section 2 — Model Building
+
+Use TF-IDF Vectorizer
+
+Train Naïve Bayes or Logistic Regression classifier
+
+Evaluate using:
+
+Accuracy
+
+Precision, Recall, F1-score
+
+Confusion Matrix
+
+🔹 Section 3 — Prediction
+
+Predict spam for custom email messages
+
+Save model for future use
+Useful resources for understanding the techniques used:
+
+Introduction to Spam Detection
+https://bit.ly/3nwiKtA
+
+Naïve Bayes Classifier
+https://bit.ly/3zc9SLH
+
+Model Evaluation Metrics
+https://bit.ly/3B12VOO
+```sh
+pip install -r requirements.txt
